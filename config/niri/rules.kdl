@@ -9,3 +9,12 @@ window-rule {
     match app-id=r#"firefox$"# title="^Picture-in-Picture$"
     open-floating true
 }
+
+// Open Path of Exile 2 in fullscreen and not floating to avoid input bugs
+window-rule {
+    match app-id="steam_app_2694490"
+    open-floating false
+    open-fullscreen true
+}
+
+
