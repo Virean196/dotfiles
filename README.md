@@ -22,6 +22,12 @@ The full list of explicitly installed packages is in `packages.txt`.
 | Laptop | `asusctl`, `rog-control-center`, `power-profiles-daemon`, `brightnessctl` | No ASUS settings were edited. All from the official repositories |
 | Snapshots | `timeshift`, `grub-btrfs`, `inotify-tools`, `cronie` | Roll back a broken system |
 
+
+### Screenshots ###
+
+![Terminal_Nvim](screenshots/Terminal_Nvim.png)
+![Fuzzel_Waybar](screenshots/Fuzzel_Waybar.png)
+
 ## 2. Configuration
 
 ### niri (`config/niri/`)
