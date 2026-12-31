@@ -13,7 +13,7 @@ The full list of explicitly installed packages is in `packages.txt`.
 | Bar, launcher | `waybar`, `fuzzel` | Status bar and app menu |
 | Wallpaper, lock, idle | `swaybg`, `swaylock`, `swayidle` | niri does not do these itself |
 | Notifications | `swaync` | Notification daemon and panel |
-| Terminal, prompt | `kitty`, `alacritty`, `starship` | `kitty` is the one bound to `Mod+T` |
+| Terminal, prompt | `kitty`, `starship` | `kitty` is the one bound to `Mod+T` |
 | Audio | `pipewire-pulse`, `wireplumber`, `pavucontrol` | Sound server and volume window |
 | Clipboard | `wl-clipboard`, `cliphist` | Copy/paste and clipboard history |
 | Passwords, portals | `mate-polkit`, `gnome-keyring`, `xdg-desktop-portal-gnome` | Admin prompts, secret storage, screen sharing and file pickers |
@@ -21,7 +21,6 @@ The full list of explicitly installed packages is in `packages.txt`.
 | Graphics | `nvidia-open`, `libva-nvidia-driver`, `vulkan-radeon`, `lib32-vulkan-radeon` | NVIDIA driver and AMD Vulkan |
 | Laptop | `asusctl`, `rog-control-center`, `power-profiles-daemon`, `brightnessctl` | No ASUS settings were edited. All from the official repositories |
 | Snapshots | `timeshift`, `grub-btrfs`, `inotify-tools`, `cronie` | Roll back a broken system |
-
 
 ### Screenshots ###
 
@@ -44,12 +43,12 @@ The full list of explicitly installed packages is in `packages.txt`.
 
 Named workspaces are used so they don't disappear or renumber when empty.
 
-Main keys: `Mod+T` terminal, `Mod+D` launcher, `Mod+B` Firefox, `Mod+E` files, `Mod+Ctrl+V` clipboard history, `Mod+Q` close, `Mod+1..4` workspaces, `Mod+Shift+/` full list.
+Main keys: `Mod+T` terminal, `Mod+Space` launcher, `Mod+B` Firefox, `Mod+E` File Explorer, `Mod+Ctrl+V` Clipboard History, `Mod+Q` or `Alt+F4` Closes focused application, `Mod+1..4` Workspaces, `Mod+Shift+/` full list.
 
 ### Look
-Colours: background `#000000`, text `#c0c0c0`, focused `#ffffff`, inactive `#555555`. Font: JetBrainsMono Nerd Font. Waybar, fuzzel and Starship follow this.
+Colours: background `#141419` and `#000000`, text `#ffffff`, focused `#ffffff`, inactive `#555555`. Font: JetBrainsMono Nerd Font. Waybar, fuzzel and Starship follow this.
 
-- Waybar uses the `niri/*` modules (the `sway/*` ones do not work on niri).
+- Waybar uses the `niri/*` modules.
 - fuzzel has `dpi-aware=no` so it follows each screen's scale.
 
 ### Wallpaper
@@ -62,10 +61,10 @@ It is loaded by `config/systemd/user/swaybg.service`.
 ### Neovim (`config/nvim/`)
 Written from scratch, using the built-in plugin manager `vim.pack`.
 
-- `lua/config/`: options, colours and keymaps.
-- `lua/plugins/`: one file per plugin, each loaded by a `require` in `init.lua`.
+- `lua/config/`: Options, colours and keymaps.
+- `lua/plugins/`: One file per plugin, each loaded by a `require` in `init.lua`.
 - Plugins: treesitter (highlighting), lspconfig (code intelligence), conform (format on save), snacks (file explorer and search), which-key (key hints), bufferline (open files).
-- `<` and `>` act as `[` and `]` because of the PT keyboard. The cost: they no longer indent.
+- `<` and `>` act as `[` and `]` because of the PT keyboard.
 - Keys: `Space e` explorer, `Space ff` files, `Space fg` text, `Space w` save, `Space bd` close buffer, `Shift+Left/Right` switch buffer.
 
 Extra tools it needs: `go gopls pyright lua-language-server ruff stylua tree-sitter-cli fd ripgrep base-devel`, plus:

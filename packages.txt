@@ -1,4 +1,3 @@
-alacritty
 amd-ucode
 asusctl
 base
