@@ -1,0 +1,14 @@
+input {
+    keyboard {
+        xkb {
+            layout "pt"
+        }
+        numlock
+    }
+
+    touchpad {
+        off
+        tap
+        natural-scroll
+    }
+}

@@ -1,0 +1,33 @@
+add_newline = true
+format = "[┌─](bright-black) $os$directory$git_branch$git_status$golang$python$nodejs$cmd_duration\n[└─](bright-black)$character"
+
+[os]
+disabled = false
+format = "[$symbol ](white)"
+[os.symbols]
+Arch = "\uf303"
+
+[directory]
+format = "[\uf07b $path](bold white)"
+
+[git_branch]
+format = "  [\ue0a0 $branch](white)"
+
+[git_status]
+format = "[ $all_status$ahead_behind](bright-black)"
+
+[golang]
+format = "  [\ue627 $version](bright-black)"
+
+[python]
+format = "  [\ue73c $version](bright-black)"
+
+[nodejs]
+format = "  [\ue718 $version](bright-black)"
+
+[cmd_duration]
+format = "  [\uf017 $duration](bright-black)"
+
+[character]
+success_symbol = "[>](bold white) "
+error_symbol = "[x](bold red) "
